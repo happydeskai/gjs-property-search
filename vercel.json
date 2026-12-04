@@ -12,7 +12,7 @@
   ],
   "routes": [
     { "src": "/api/(.*)", "dest": "/api/$1" },
-    { "src": "/(.*)", "has": [{ "type": "host", "value": "gjs-property-search-git-cl-c2218c-lucy-chambers-blighs-projects.vercel.app" }], "dest": "/api/host-redirect.js?__path=$1" },
+    { "src": "/(.*)", "has": [{ "type": "host", "value": "gjs-property-search.vercel.app" }], "dest": "/api/host-redirect.js?__path=$1" },
     { "src": "/agents/(.*)", "dest": "/public/agents/$1" },
     { "src": "/hero-bg.jpg", "dest": "/public/hero-bg.jpg" },
     { "src": "/properties.json", "dest": "/properties.json" },
