@@ -1,5 +1,70 @@
 [
   {
+    "id": 358186,
+    "status": "Under Offer",
+    "address": "44 High Street",
+    "town": "Bromsgrove",
+    "postcode": "B61 8HQ",
+    "lat": 52.333969,
+    "lon": -2.061572,
+    "types": [
+      "Office",
+      "Retail"
+    ],
+    "raw_types": [
+      "Office",
+      "Retail"
+    ],
+    "to_let": true,
+    "for_sale": false,
+    "size_from_sqft": 1686,
+    "size_to_sqft": 1686,
+    "summary": "Bromsgrove Town Centre Retail / Office Space",
+    "description": "44 High Street offers a mid-terrace unit that forms part of a larger retail parade.  The building is arranged over the ground, first and second floors.  The property offers a retail/ office area over the ground floor, which provides a prominent frontage to the High Street.  Over the first and second floors there is ancillary office accommodation.  There are WC and kitchen facilities within the premises. \n\t\t\t\t\nGround Floor 618 sq ft / 57.4 sq m \nFirst Floor 580 sq ft / 53.9 sq m\nSecond Floor 487 sq ft / 45.2 sq m \nTotal\t1,686 sq ft\t156.5 sq m",
+    "location": "The property is situated in Bromsgrove Town Centre, to the southern end of the High Street.  Bromsgrove is a busy Worcestershire market town with easy access to the motorway network with Junctions 4 and 5 of the M5 motorway and Junction 1 of the M42 motorway being within three miles of the town centre, giving access to the Midlands motorway network.\n\nBirmingham City Centre is situated approximately 13 miles to the north and Worcester City Centre is situated approximately 12 miles to the south.",
+    "features": [
+      "1,685 sq ft (156.5 sq m) NIA",
+      "Well proportioned accommodation over three floors",
+      "Benefitting from a prominent frontage",
+      "Town centre location"
+    ],
+    "rent_psf": 10.38,
+    "rent_pa": 17500,
+    "rent": "£17,500 per annum",
+    "business_rates_psf": 0,
+    "rateable_value": 10500,
+    "epc_rating": "D (97)",
+    "images": [
+      "https://as-images.imgix.net/e486536b77405b5142e3be0eecd16a17-20261112-112408.jpg",
+      "https://as-images.imgix.net/6456b358013228bb21876f45fd51e9b6-20261112-112108.jpg",
+      "https://as-images.imgix.net/a56d09ee6ee8f3c207da00e4c3facfbe-20261112-112053.jpg",
+      "https://as-images.imgix.net/57e2bf4a17ad4795b0d80f5c11a28b93-20261112-112120.jpg",
+      "https://as-images.imgix.net/06649671650a0c693139ce27922ae798-20261112-112201.jpg",
+      "https://as-images.imgix.net/565e474d2e2ebeee3bf93eab2efa0568-20261112-111917.jpg",
+      "https://as-images.imgix.net/5cb5a705f73d1b206ca04a8d2f7f1d5e-20261112-111820.jpg",
+      "https://as-images.imgix.net/ab138b8462e9b0587653769ac4f30607-20261112-111811.jpg",
+      "https://as-images.imgix.net/d7ff14c7b2dbc2bf6f7077360c774658-20261112-111646.jpg",
+      "https://as-images.imgix.net/b2650cb93dd3a4a5e8cbb0f156e268fd-20261112-111627.jpg",
+      "https://as-images.imgix.net/f4faac5cb0ddecc2e8c47386d9943d0b-20261112-111549.jpg",
+      "https://as-images.imgix.net/6295bd3ec2232ed33481e6c40890a9ef-20261112-111535.jpg",
+      "https://as-images.imgix.net/1485adc6ee12d696c28063496e0204e6-20261112-111455.jpg",
+      "https://as-images.imgix.net/14cd4bc02f9085dd2e1e6e7667639e0d-20261112-111439.jpg"
+    ],
+    "brochure_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/b12e35e57584c027c1e21860bdc59d79-gjs-dillon-particulars-44-high-street-bromsgrove-b61-8hq-1.pdf",
+    "floor_plan_urls": [],
+    "contacts": [
+      {
+        "name": "Roy Wilkes",
+        "email": "roywilkes@gjsdillon.co.uk",
+        "phone": "01905 676 169",
+        "mobile": "",
+        "company": "GJS Dillon Limited",
+        "branch": "Droitwich"
+      }
+    ],
+    "last_updated": "2026-12-07 09:18:27"
+  },
+  {
     "id": 426611,
     "status": "Available",
     "address": "31 Pump Street",
@@ -2045,71 +2110,6 @@
       }
     ],
     "last_updated": "2026-11-13 15:34:48"
-  },
-  {
-    "id": 358186,
-    "status": "Available",
-    "address": "44 High Street",
-    "town": "Bromsgrove",
-    "postcode": "B61 8HQ",
-    "lat": 52.333969,
-    "lon": -2.061572,
-    "types": [
-      "Office",
-      "Retail"
-    ],
-    "raw_types": [
-      "Office",
-      "Retail"
-    ],
-    "to_let": true,
-    "for_sale": false,
-    "size_from_sqft": 1686,
-    "size_to_sqft": 1686,
-    "summary": "Bromsgrove Town Centre Retail / Office Space",
-    "description": "44 High Street offers a mid-terrace unit that forms part of a larger retail parade.  The building is arranged over the ground, first and second floors.  The property offers a retail/ office area over the ground floor, which provides a prominent frontage to the High Street.  Over the first and second floors there is ancillary office accommodation.  There are WC and kitchen facilities within the premises. \n\t\t\t\t\nGround Floor 618 sq ft / 57.4 sq m \nFirst Floor 580 sq ft / 53.9 sq m\nSecond Floor 487 sq ft / 45.2 sq m \nTotal\t1,686 sq ft\t156.5 sq m",
-    "location": "The property is situated in Bromsgrove Town Centre, to the southern end of the High Street.  Bromsgrove is a busy Worcestershire market town with easy access to the motorway network with Junctions 4 and 5 of the M5 motorway and Junction 1 of the M42 motorway being within three miles of the town centre, giving access to the Midlands motorway network.\n\nBirmingham City Centre is situated approximately 13 miles to the north and Worcester City Centre is situated approximately 12 miles to the south.",
-    "features": [
-      "1,685 sq ft (156.5 sq m) NIA",
-      "Well proportioned accommodation over three floors",
-      "Benefitting from a prominent frontage",
-      "Town centre location"
-    ],
-    "rent_psf": 10.38,
-    "rent_pa": 17500,
-    "rent": "£17,500 per annum",
-    "business_rates_psf": 0,
-    "rateable_value": 10500,
-    "epc_rating": "D (97)",
-    "images": [
-      "https://as-images.imgix.net/e486536b77405b5142e3be0eecd16a17-20261112-112408.jpg",
-      "https://as-images.imgix.net/6456b358013228bb21876f45fd51e9b6-20261112-112108.jpg",
-      "https://as-images.imgix.net/a56d09ee6ee8f3c207da00e4c3facfbe-20261112-112053.jpg",
-      "https://as-images.imgix.net/57e2bf4a17ad4795b0d80f5c11a28b93-20261112-112120.jpg",
-      "https://as-images.imgix.net/06649671650a0c693139ce27922ae798-20261112-112201.jpg",
-      "https://as-images.imgix.net/565e474d2e2ebeee3bf93eab2efa0568-20261112-111917.jpg",
-      "https://as-images.imgix.net/5cb5a705f73d1b206ca04a8d2f7f1d5e-20261112-111820.jpg",
-      "https://as-images.imgix.net/ab138b8462e9b0587653769ac4f30607-20261112-111811.jpg",
-      "https://as-images.imgix.net/d7ff14c7b2dbc2bf6f7077360c774658-20261112-111646.jpg",
-      "https://as-images.imgix.net/b2650cb93dd3a4a5e8cbb0f156e268fd-20261112-111627.jpg",
-      "https://as-images.imgix.net/f4faac5cb0ddecc2e8c47386d9943d0b-20261112-111549.jpg",
-      "https://as-images.imgix.net/6295bd3ec2232ed33481e6c40890a9ef-20261112-111535.jpg",
-      "https://as-images.imgix.net/1485adc6ee12d696c28063496e0204e6-20261112-111455.jpg",
-      "https://as-images.imgix.net/14cd4bc02f9085dd2e1e6e7667639e0d-20261112-111439.jpg"
-    ],
-    "brochure_url": "https://s3-eu-west-1.amazonaws.com/agents-society-assets-files/b12e35e57584c027c1e21860bdc59d79-gjs-dillon-particulars-44-high-street-bromsgrove-b61-8hq-1.pdf",
-    "floor_plan_urls": [],
-    "contacts": [
-      {
-        "name": "Roy Wilkes",
-        "email": "roywilkes@gjsdillon.co.uk",
-        "phone": "01905 676 169",
-        "mobile": "",
-        "company": "GJS Dillon Limited",
-        "branch": "Droitwich"
-      }
-    ],
-    "last_updated": "2026-11-12 15:57:29"
   },
   {
     "id": 380213,
