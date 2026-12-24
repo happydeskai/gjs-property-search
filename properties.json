@@ -1,5 +1,75 @@
 [
   {
+    "id": 449090,
+    "status": "Coming Soon",
+    "address": "Unit 1 North Bank",
+    "town": "Droitwich",
+    "postcode": "WR9 9AU",
+    "lat": 52.281996398151,
+    "lon": -2.1610769624634,
+    "types": [
+      "Industrial"
+    ],
+    "raw_types": [
+      "Industrial"
+    ],
+    "to_let": true,
+    "for_sale": false,
+    "size_from_sqft": 5266,
+    "size_to_sqft": 5266,
+    "summary": "Industrial/Garage space with offices on the popular Berry Hill Industrial Estate",
+    "description": "Unit 1 North Bank comprises a detached industrial unit of steel portal frame with part brick elevations and part steel profile sheet, under a pitched, steel profile sheet roof with intermittent roof lights. The unit is accessed via a pedestrian door to the front, which sits alongside a roller shutter door. To the rear of the property there is a gated yard, with there being a further pedestrian door connecting to the yard.\n\nThe accommodation includes a warehouse which benefitsfrom a minimum eaves height of 3.9m and a maximum eaves heigh of 5.2m. There is a three phase power supply to the warehouse. The unit also has internal offices and welfare facilities over the ground and first floor. We note that an additional section of first floor offices (and thus ground floor as well) has been added by the current occupier. Whilst they do not detriment the unit, they may not appeal to all occupiers and we may get requests to remove them, which can be assessed on a case by case basis.\n\nExternally there is a secure, gated yard to the rear, which also benefits from a container and compressor house. To the front there is off street car parking.",
+    "location": "Droitwich is a well-known Worcestershire spa town being popular with local and national companies (due to its obvious communication links) as well as having a strong business community and good facilities.\n\nBirmingham city centre is situated approximately 22 miles to the north east, Bromsgrove is situated approximately seven miles to the north east, Worcester city centre is situated approximately eight miles to the south west, Kidderminster is situated approximately nine miles to the north and Redditch is situated approximately 17 miles to the north east.\n\nThe M5 motorway is in close proximity to property with Junction 5 being approximately two miles by road to the north. From Junction 5, the M5 leads north to Birmingham, the M42, M40, M6 and Birmingham International Airport and southwards to the southwest, M50 and Wales. Droitwich town centre has a main line railway station with regular trains to Birmingham to the north and Worcester to the south, and a travel time of approximately 2 hrs 35 mins to London Paddington via Worcester.",
+    "features": [
+      "5,266 sq ft (489.26 sq m)",
+      "Guide Rent of £36,000 per annum",
+      "Eaves height of 5.2m"
+    ],
+    "rent_psf": 6.84,
+    "rent_pa": 36000,
+    "rent": "£36,000 per annum",
+    "business_rates_psf": 0,
+    "rateable_value": 0,
+    "epc_rating": "",
+    "images": [
+      "https://as-images.imgix.net/997bdc5a87e041e1c24780e65c51bd36-20261223-142704.jpg",
+      "https://as-images.imgix.net/49dc90573644960805105861e0e470ea-street-view-disposal-449090.jpg",
+      "https://as-images.imgix.net/ee40d824b7fcc622789b6f765c595232-20261223-143050.jpg",
+      "https://as-images.imgix.net/cc1ce6f475642aa3c950a721db2e0f8f-20261223-143219.jpg",
+      "https://as-images.imgix.net/45c66cb9ab49ac0332346588ae5bb930-20261223-143123.jpg",
+      "https://as-images.imgix.net/0fa7f9bc55e8f09c4061e33299beecc8-20261223-142426.jpg",
+      "https://as-images.imgix.net/b10f6ca9558a75f6fc0fc9b3b37f3cd9-20261223-142921.jpg"
+    ],
+    "floor_plan_urls": [],
+    "contacts": [
+      {
+        "name": "Fergus Edwards",
+        "email": "fergusedwards@gjsdillon.co.uk",
+        "phone": "01905 676 169",
+        "mobile": "07394 569 126",
+        "company": "GJS Dillon Limited",
+        "branch": "Droitwich"
+      },
+      {
+        "name": "Roy Wilkes",
+        "email": "roywilkes@gjsdillon.co.uk",
+        "phone": "01905 676 169",
+        "mobile": "",
+        "company": "GJS Dillon Limited",
+        "branch": "Droitwich"
+      },
+      {
+        "name": "Susanne Phipps",
+        "email": "susannephipps@gjsdillon.co.uk",
+        "phone": "01905 676169",
+        "mobile": "",
+        "company": "GJS Dillon Limited",
+        "branch": "Droitwich"
+      }
+    ],
+    "last_updated": "2026-12-24 12:02:08"
+  },
+  {
     "id": 389415,
     "status": "Under Offer",
     "address": "17 Victoria Square",
